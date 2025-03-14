@@ -886,7 +886,7 @@ endef
 endif
 
 ################ EXFAT #########################
-# 3.10 and 4.4 take exfat from exfat-nofuse. 7.4 has the driver in the tree;
+# 3.10 and 4.4 have no exfat driver: only fat/vfat. 7.4 has the driver in the tree;
 # cards of 64 GB and more come formatted as exFAT. Modular like vfat: S09mmc
 # loads it before a card can be automounted.
 ifeq ($(KERNEL_VERSION_7)$(BR2_THINGINO_SDCARD),yy)
